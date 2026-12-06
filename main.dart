@@ -6,8 +6,17 @@ import 'produksusuuht.dart';
 
 void main() {
   bool jalan = true;
-  List<Produk> katalog = [];
-  int nomor = 1;
+  // Data awal: 2 produk supaya menu Lihat (2) dan Hapus (3) bisa langsung dipakai
+  List<Produk> katalog = [
+    Produksususteril(
+      id: 1,
+      nama: 'Susu Steril Bear Brand',
+      harga: 12000.0,
+      kemasan: 'Kaleng',
+    )..sethargadiskon = 10800.0,
+    Produksusuuht(id: 2, nama: 'Susu UHT Ultra Milk', harga: 6500.0, rasa: 'Coklat'),
+  ];
+  int nomor = 3; // id berikutnya, karena id 1 dan 2 sudah dipakai
 
   tampilmenu() {
     stdout.writeln('==========================');
